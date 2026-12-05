@@ -24,6 +24,7 @@ import { TuiRoot } from "@taiga-ui/core";
 })
 export class App {
   protected readonly theme = signal<"light" | "dark">("light");
+  protected readonly currentYear = new Date().getFullYear();
 
   protected toggleTheme(): void {
     this.theme.update((current) => (current === "light" ? "dark" : "light"));

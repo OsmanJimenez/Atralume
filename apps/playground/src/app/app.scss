@@ -267,3 +267,29 @@ h1 {
     max-width: 14rem;
   }
 }
+
+.site-footer {
+  border-top: 1px solid var(--atr-sys-color-outline-variant);
+  color: var(--atr-sys-color-on-surface-variant);
+  font-size: var(--atr-ref-font-size-12);
+  margin-block-start: var(--atr-sys-spacing-2xl);
+  margin-inline: auto;
+  max-width: 72rem;
+  padding-block: var(--atr-sys-spacing-lg) var(--atr-sys-spacing-sm);
+  text-align: center;
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: var(--atr-sys-color-on-surface);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--atr-sys-color-primary);
+      text-decoration: underline;
+    }
+  }
+}
