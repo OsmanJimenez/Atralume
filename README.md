@@ -199,5 +199,5 @@ npm run storybook   # Launch Storybook at http://127.0.0.1:6006
 
 Released under the [MIT License](LICENSE). Third-party notices are documented in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
-**Osman Armando Jiménez Cortés**  
+**Osman Armando Jimenez Cortes**  
 [Portfolio](https://osmanjimenez.com/) · [GitHub](https://github.com/OsmanJimenez)

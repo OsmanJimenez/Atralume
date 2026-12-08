@@ -18,8 +18,8 @@ describe("AtralumeAvatar", () => {
   it("uses dimensions, loading, alt host and image fallback without retry loops", async () => {
     const f = TestBed.createComponent(AtralumeAvatar);
     f.componentRef.setInput("src", "/person.webp");
-    f.componentRef.setInput("name", "Osman José Jiménez");
-    f.componentRef.setInput("alt", "Osman Jiménez");
+    f.componentRef.setInput("name", "Osman José Jimenez");
+    f.componentRef.setInput("alt", "Osman Jimenez");
     f.detectChanges();
     await f.whenStable();
     const e = f.nativeElement as HTMLElement;
@@ -28,7 +28,7 @@ describe("AtralumeAvatar", () => {
     expect(img.height).toBe(64);
     expect(img.alt).toBe("");
     expect(img.loading).toBe("lazy");
-    expect(e.getAttribute("aria-label")).toBe("Osman Jiménez");
+    expect(e.getAttribute("aria-label")).toBe("Osman Jimenez");
     img.dispatchEvent(new Event("error"));
     f.detectChanges();
     await f.whenStable();

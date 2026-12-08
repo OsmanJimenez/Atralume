@@ -50,7 +50,7 @@ export const BrokenImage: Story = {
     await waitFor(
       () =>
         expect(
-          within(canvasElement).getByRole("img", { name: "Osman Jiménez" }),
+          within(canvasElement).getByRole("img", { name: "Osman Jimenez" }),
         ).toHaveTextContent("OJ"),
       { timeout: 5000 },
     );
