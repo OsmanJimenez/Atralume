@@ -1,0 +1,21 @@
+# Atralume
+
+> Accessible standalone Angular design system by Osman Jimenez, with DTCG design tokens, adaptive light and dark themes, glass surfaces and a stable brand API on top of Taiga UI 5.
+
+The package is `@osmanjimenez/atralume`. Its documented 0.2.5 catalogue provides 62 public entrypoints for actions, forms, overlays, navigation, layout, data display and media. It uses Angular 22 and Nx, with interactive Storybook documentation. The library exposes `provideAtralume()` and scoped theme attributes; consumers use secondary entrypoints rather than internal files. Accessibility is a design and testing target, not a guarantee that every consuming application conforms to WCAG.
+
+The 0.2.5 release includes an icon catalogue with searchable Taiga/Lucide identifiers and an Image 360 viewer supporting drag, mobile gyroscope and stereo viewing on compatible devices. The package has an MIT license and declares Taiga UI as peer dependencies.
+
+## Use Atralume
+
+- [Live Storybook](https://atralume.osmanjimenez.dev/): interactive component catalogue and documentation.
+- [Package registry metadata](https://registry.npmjs.org/@osmanjimenez%2fatralume/latest): published npm package version, dependencies and distribution metadata.
+- [Consumer quick start and component catalogue](https://github.com/OsmanJimenez/Atralume/blob/master/README.md): installation, providers, theme setup and public secondary entrypoints.
+- [Theming](https://github.com/OsmanJimenez/Atralume/blob/master/docs/theming.md): documented theme and token usage.
+
+## Architecture and maintenance
+
+- [Architecture](https://github.com/OsmanJimenez/Atralume/blob/master/docs/architecture.md): design-system structure.
+- [Taiga UI token bridge](https://github.com/OsmanJimenez/Atralume/blob/master/docs/architecture/taiga-ui-token-bridge.md): mapping brand tokens onto runtime components.
+- [Changelog](https://github.com/OsmanJimenez/Atralume/blob/master/CHANGELOG.md): version history.
+- [MIT license](https://github.com/OsmanJimenez/Atralume/blob/master/LICENSE): license terms.
