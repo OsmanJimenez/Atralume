@@ -42,7 +42,10 @@ const config: StorybookConfig = {
   framework: { name: "@storybook/angular", options: {} },
   // Taiga styles resolve `/assets/taiga-ui/icons/*.svg`. Serve the same
   // normalized assets that ship with the Atralume npm package.
-  staticDirs: [{ from: "../src/assets", to: "/assets" }],
+  staticDirs: [
+    { from: "../src/assets", to: "/assets" },
+    { from: "./llms", to: "/" },
+  ],
   async webpackFinal(config) {
     config.resolve = config.resolve ?? {};
     config.resolve.alias = {
